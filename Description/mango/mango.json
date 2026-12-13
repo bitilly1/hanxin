@@ -93,7 +93,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "1.0.2-1",
+"text": "1.2-1",
 "title": "最新版本"
 },
 {
@@ -116,6 +116,29 @@
 "class": "DepictionStackView",
 "tabname": "更新日志",
 "views": [
+{
+"class": "DepictionLayerView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "1.2-1",
+"fontWeight": "bold",
+"fontSize": 16
+},
+{
+"class": "DepictionLabelView",
+"text": "日志更新于 2026.12.13",
+"fontWeight": "semibold",
+"fontSize": 12,
+"textColor": "#999",
+"alignment": 2
+}
+]
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "\n\n1.新的窗口下沉形态\n\n2.支持横条三段式\n\n3.下沉下滑杀应用\n\n4.下沉墓碑\n\n5.下沉切后台·启后图遮挡\n\n6.启动图按钮·启动图遮挡"
+},
 {
 "class": "DepictionLayerView",
 "views": [
