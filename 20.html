@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>古诗三首 · 答题闯关</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#3f3128;background:linear-gradient(180deg,#dcefff 0%,#eaf7ef 42%,#fdf4e3 100%);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding:12px 0 70px}
+.deco{position:fixed;left:0;top:0;right:0;bottom:0;pointer-events:none;overflow:hidden;z-index:0}
+.cloud{position:absolute;background:#fff;border-radius:50%;opacity:.7;filter:blur(4px);animation:fl 9s ease-in-out infinite}
+.c1{width:130px;height:62px;top:22px;left:-34px}
+.c2{width:88px;height:44px;top:118px;right:-20px;animation-delay:1.6s}
+.c3{width:150px;height:70px;top:206px;left:14%;opacity:.45;animation-delay:3s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.mtn{position:fixed;left:0;right:0;bottom:0;width:100%;opacity:.42;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:0 15px}
+.topbar{display:flex;align-items:center;gap:10px;padding:11px 13px;background:rgba(255,255,255,.8);border:2px solid #fff;border-radius:20px;box-shadow:0 8px 22px rgba(120,110,90,.12)}
+.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(140deg,#ffd77a,#ffb347);box-shadow:0 4px 10px rgba(240,169,47,.35)}
+h1{margin:0;font-size:16.5px;letter-spacing:.5px}
+.sub{margin:2px 0 0;font-size:11.5px;color:#9a8a74}
+.sound{margin-left:auto;border:none;width:40px;height:40px;border-radius:50%;background:#f1f6ff;font-size:18px;cursor:pointer}
+.hud{display:flex;justify-content:space-between;align-items:center;margin:16px 3px 8px;font-size:13.5px;font-weight:700;color:#6d5b47}
+.bar{height:12px;border-radius:99px;background:#e9e1d2;overflow:hidden;box-shadow:inset 0 1px 3px rgba(0,0,0,.07)}
+.barFill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#8fdfb4,#2fae63);transition:width .35s}
+.qcard{background:#fffdf8;border:2px solid #f0e6d2;border-radius:24px;padding:18px 15px 16px;margin-top:15px;box-shadow:0 14px 30px rgba(140,120,90,.13);animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.tag{display:inline-block;font-size:11.5px;color:#a98b52;background:#fdf3dd;border:1px dashed #e9d3a6;border-radius:99px;padding:3px 10px;margin-bottom:11px}
+.qtext{font-size:17px;line-height:1.68;font-weight:700;margin:0 0 15px;letter-spacing:.2px}
+.opt{display:flex;align-items:center;gap:11px;width:100%;min-height:56px;padding:11px 13px;margin-bottom:10px;border:2px solid #ecdfc6;border-radius:16px;background:#fff;font-size:16px;line-height:1.45;color:#3f3128;text-align:left;cursor:pointer;font-family:inherit;transition:transform .12s,border-color .12s,background .12s}
+.opt:active{transform:scale(.985)}
+.opt .k{flex:0 0 auto;width:29px;height:29px;border-radius:50%;background:#f6eddb;color:#b08b48;font-weight:700;font-size:15px;display:grid;place-items:center}
+.opt .t{flex:1}
+.opt.correct{border-color:#2fae63;background:#eafaf0}
+.opt.correct .k{background:#2fae63;color:#fff}
+.opt.wrong{border-color:#e8554d;background:#fdeeec;animation:shake .38s}
+.opt.wrong .k{background:#e8554d;color:#fff}
+.opt.dim{opacity:.55}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.fb{margin-top:4px;padding:12px 13px;border-radius:15px;font-size:14px;line-height:1.72;display:none}
+.fb.show{display:block;animation:pop .25s ease}
+.fb.ok{background:#eafaf0;border:1px dashed #9fdcbb;color:#1e7a4a}
+.fb.no{background:#fdeeec;border:1px dashed #f2b5b1;color:#a8382f}
+.next{display:none;width:100%;min-height:52px;margin-top:13px;border:none;border-radius:16px;font-size:16.5px;font-weight:700;color:#fff;background:linear-gradient(135deg,#ffb347,#f0852f);box-shadow:0 8px 18px rgba(240,133,47,.32);cursor:pointer;font-family:inherit}
+.next.show{display:block;animation:pop .25s ease}
+.result{display:none;margin-top:15px}
+.result.show{display:block;animation:pop .35s ease}
+.rcard{background:#fffdf8;border:2px solid #f0e6d2;border-radius:26px;padding:24px 16px 20px;text-align:center;box-shadow:0 16px 36px rgba(140,120,90,.16)}
+.badge{width:110px;height:110px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:50px;background:radial-gradient(circle at 30% 25%,#fff3cf,#ffd166);box-shadow:0 10px 24px rgba(240,169,47,.4);animation:beat 1.7s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.level{font-size:27px;font-weight:800;letter-spacing:2px;margin:2px 0 0;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.stars{font-size:19px;letter-spacing:4px;margin:7px 0 3px;color:#f0a92f}
+.scoreLine{font-size:14.5px;color:#6d5b47}
+.scoreLine b{font-size:22px;color:#f0852f;margin:0 3px}
+.comment{font-size:14px;line-height:1.8;color:#5d4c3b;margin:13px 0 0;text-align:left;background:#fbf7ee;border-radius:14px;padding:12px 14px}
+.btns{display:flex;gap:9px;margin-top:15px}
+.btn{flex:1;min-height:50px;border:none;border-radius:15px;font-size:15.5px;font-weight:700;font-family:inherit;cursor:pointer}
+.btnMain{color:#fff;background:linear-gradient(135deg,#7ed6a5,#2fae63);box-shadow:0 8px 18px rgba(47,174,99,.26)}
+.btnGhost{background:#f4efe4;color:#6d5b47;border:2px solid #e7dcc6}
+.review{margin-top:14px;display:none}
+.review.show{display:block}
+.rtitle{font-size:13.5px;font-weight:700;color:#6d5b47;margin:0 0 9px 3px}
+.ritem{background:#fff;border:2px solid #f0e6d2;border-radius:16px;padding:11px 13px;margin-bottom:9px;font-size:13.5px;line-height:1.7;text-align:left}
+.ritem .q{font-weight:700;margin-bottom:4px}
+.ritem .mine{color:#c0392b}
+.ritem .right{color:#1e7a4a}
+.confetti{position:fixed;top:-14px;width:8px;height:12px;border-radius:2px;z-index:2;opacity:.9;pointer-events:none;animation:fall linear forwards}
+.tip{margin:14px 3px 0;font-size:12.5px;line-height:1.7;color:#8d7a63;background:rgba(255,255,255,.7);border:1px dashed #e3d6bd;border-radius:14px;padding:10px 12px}
+@keyframes fall{to{transform:translateY(106vh) rotate(560deg);opacity:.85}}
+</style>
+</head>
+<body>
+<div class="deco">
+  <div class="cloud c1"></div>
+  <div class="cloud c2"></div>
+  <div class="cloud c3"></div>
+</div>
+<svg class="mtn" viewBox="0 0 400 120" preserveAspectRatio="none"><path d="M0,120 L55,58 L92,86 L140,34 L196,92 L238,60 L292,100 L340,62 L400,120 Z" fill="#8fb6a0"/><path d="M0,120 L48,86 L104,108 L156,72 L214,110 L268,84 L330,112 L400,88 L400,120 Z" fill="#6f9c88" opacity=".75"/></svg>
+<div class="wrap">
+  <div class="topbar">
+    <div class="logo">🏮</div>
+    <div>
+      <h1>古诗三首 · 答题闯关</h1>
+      <p class="sub">三年级上册 · 选择题专练</p>
+    </div>
+    <button class="sound" id="soundBtn" aria-label="声音开关">🔊</button>
+  </div>
+  <div class="hud">
+    <span id="hudNum">第 1 / 21 题</span>
+    <span id="hudScore">⭐ 0 分</span>
+  </div>
+  <div class="bar"><div class="barFill" id="barFill"></div></div>
+  <div id="quiz"></div>
+  <div class="tip" id="tip">💡 每答一题都会告诉你为什么；答完 21 题，就能领到你的古诗等级啦！</div>
+  <div class="result" id="result">
+    <div class="rcard">
+      <div class="badge" id="badge">🏆</div>
+      <p class="level" id="level">古诗达人</p>
+      <div class="stars" id="stars">★★★★★</div>
+      <p class="scoreLine">答对 <b id="scoreNum">0</b> 题，共 21 题</p>
+      <div class="comment" id="comment"></div>
+      <div class="btns">
+        <button class="btn btnMain" id="againBtn">再来一次 🔁</button>
+        <button class="btn btnGhost" id="reviewBtn">看错题 📖</button>
+      </div>
+    </div>
+    <div class="review" id="review"></div>
+  </div>
+</div>
+<script>
+(function(){
+  var QS = [
+    {part:'一、基础字音与字词', q:'下列词语中加点字读音完全正确的一项是（　）', opts:['孤帆（fán）','初江（chǔ）','青苔（tāi）','亦（yì）'], ans:3, exp:'“帆”读 fān，“初”读 chū，“苔（青苔）”读 tái；只有“亦”读 yì，完全正确。'},
+    {part:'一、基础字音与字词', q:'“宜（yí）人风里花欲放”中，加点字“宜”的读音是（　）', opts:['yí','yì','yǐ','yī'], ans:0, exp:'“宜”读 yí，是第二声，要注意别读成第四声。'},
+    {part:'一、基础字音与字词', q:'“抹”是多音字，下列词语中加点字读音与其他三项不同的一项是（　）', opts:['抹布','涂抹','抹粉','抹黑'], ans:0, exp:'“抹布”读 mā；“涂抹、抹粉、抹黑”都读 mǒ。'},
+    {part:'一、基础字音与字词', q:'根据拼音“①gū fān”，填入括号内的词语正确的是（　）', opts:['孤单','孤帆','姑苏','孤芳'], ans:1, exp:'gū fān 对应“孤帆”，指孤单的一只帆船，诗中“孤帆一片日边来”就是它。'},
+    {part:'一、基础字音与字词', q:'根据拼音“②chǔ jiāng”，填入括号内的词语正确的是（　）', opts:['初将','出江','初江','楚江'], ans:3, exp:'“楚”读 chǔ，楚江指长江流经古楚地的一段，诗中“天门中断楚江开”。'},
+    {part:'二、《鹿柴》诗意理解', q:'王维《鹿柴》中，“柴”字的读音和意思分别是（　）', opts:['chái；柴火','zhài；同“寨”，栅栏','chái；栅栏','zhài；柴火'], ans:1, exp:'“鹿柴”的“柴”读 zhài，同“寨”，指用树木围成的栅栏；这里是地名。'},
+    {part:'二、《鹿柴》诗意理解', q:'补全诗句：“空山不见人，（　）。”', opts:['但闻人语响','但闻鸟语响','唯闻人语响','只闻人语响'], ans:0, exp:'原句是“空山不见人，但闻人语响”。“但”是“只”的意思。'},
+    {part:'二、《鹿柴》诗意理解', q:'补全诗句：“（　），复照青苔上。”', opts:['返景入深林','返影入深林','反景入深林','返景入森林'], ans:0, exp:'原句是“返景入深林，复照青苔上”，“景”在这里通“影”，指夕阳返照的光。'},
+    {part:'二、《鹿柴》诗意理解', q:'诗句“复照青苔上”的正确意思是（　）', opts:['余晖又照在青苔上','青苔再次被照亮','余晖反复照在青苔上','阳光重复照着青苔'], ans:0, exp:'“复”是“又、再”，“景”是夕阳的余晖，所以是夕阳的余晖又照在青苔上。'},
+    {part:'二、《鹿柴》诗意理解', q:'王维说：“那日我闲游至鹿柴，一眼望去，（　），却能隐隐听到（　）。”填入最恰当的一项', opts:['空山不见人；人语响','深林不见人；鸟鸣声','青苔布满地；流水声','空山不见人；鸟鸣声'], ans:0, exp:'这两处正好对应诗句“空山不见人，但闻人语响”，写山中空寂、只闻人声。'},
+    {part:'三、《饮湖上初晴后雨》理解', q:'补全诗句：“水光潋滟晴方好，（　）。”', opts:['山色空蒙雨亦奇','山色空明雨亦奇','山色迷茫雨亦奇','山色空蒙雨亦齐'], ans:0, exp:'原句是“山色空蒙雨亦奇”，“空蒙”形容雨中雾气迷蒙的样子。'},
+    {part:'三、《饮湖上初晴后雨》理解', q:'“水光潋滟晴方好，山色空蒙雨亦奇”两句诗，写出了（　）情况下的西湖景色。', opts:['不同天气','不同时间','不同季节','不同地点'], ans:0, exp:'一句写晴天波光闪动，一句写雨天山色迷蒙，写的是不同天气下的西湖。'},
+    {part:'三、《饮湖上初晴后雨》理解', q:'给“水光潋滟晴方好”配一幅画，画中一定会有的景物是（　）', opts:['美丽的荷花','闪动的波光','迷蒙的小雨','西施的画像'], ans:1, exp:'“潋滟”就是水面波光闪动的样子，晴天阳光照在水面上，波光闪闪。'},
+    {part:'三、《饮湖上初晴后雨》理解', q:'诗人把西湖比作西子（西施），这个比喻恰当吗？最合理的解释是（　）', opts:['恰当。因为西湖和西施都很美。','恰当。因为西湖和西施在同一个地方。','恰当。因为西湖晴天雨天都美，正如西施淡妆浓抹都美。','不恰当。因为西施是古代美女，西湖是自然风景，二者没有可比性。'], ans:2, exp:'“淡妆浓抹总相宜”是说西施怎么打扮都好看，正对应西湖晴天雨天都美，所以这个比喻很妙。'},
+    {part:'四、古诗字词意思理解', q:'“但闻人语响”中的“但”是什么意思？', opts:['但是','只、只是','全都','一定'], ans:1, exp:'“但”在这里是“只、只是”，意思是只听见人说话的声音。'},
+    {part:'四、古诗字词意思理解', q:'“返景入深林”中的“返景”指的是（　）', opts:['返回的景色','晚上的月亮','傍晚的阳光','水里的倒影'], ans:2, exp:'“景”在这里同“影”，“返景”指傍晚夕阳返照的光，所以是傍晚的阳光。'},
+    {part:'四、古诗字词意思理解', q:'“但闻人语响”中的“闻”是什么意思？', opts:['用鼻子闻','有名气','看见','听见'], ans:3, exp:'古诗句里的“闻”大多是“听见”，所以是听见人说话的声音，不是用鼻子闻。'},
+    {part:'四、古诗字词意思理解', q:'“水光潋滟晴方好”中的“潋滟”形容（　）', opts:['水面很平静','波光闪动的样子','波浪很大','水很清澈见底'], ans:1, exp:'“潋滟”就是水面波光闪闪、一晃一晃的样子。'},
+    {part:'四、古诗字词意思理解', q:'“水光潋滟晴方好”中的“方”是什么意思？', opts:['方形','地方','正','方向'], ans:2, exp:'“方”在这里是“正”，“晴方好”就是晴天正美好。'},
+    {part:'四、古诗字词意思理解', q:'“山色空蒙雨亦奇”中的“空蒙”形容（　）', opts:['隐隐约约的样子','空荡荡没有东西','天空又高又蓝','雨下得很大'], ans:0, exp:'“空蒙”形容雨中雾气迷蒙、隐隐约约的样子，不是“空荡荡”。'},
+    {part:'四、古诗字词意思理解', q:'“山色空蒙雨亦奇”中的“亦”是什么意思？', opts:['已经','只有','不同','也'], ans:3, exp:'“亦”是“也”，“雨亦奇”就是下雨时也很奇妙。'}
+  ];
+
+  var total = QS.length;
+  var idx = 0, score = 0, locked = false, soundOn = true, answers = [];
+
+  var quizEl = document.getElementById('quiz');
+  var resultEl = document.getElementById('result');
+
+  function updateHud(){
+    document.getElementById('hudNum').textContent = '第 ' + Math.min(idx+1,total) + ' / ' + total + ' 题';
+    document.getElementById('hudScore').textContent = '⭐ ' + score + ' 分';
+    var done = locked ? idx+1 : idx;
+    document.getElementById('barFill').style.width = (done/total*100) + '%';
+  }
+
+  function renderQ(){
+    locked = false;
+    var tp = document.getElementById('tip'); if (tp) tp.style.display = 'block';
+    var q = QS[idx];
+    var h = '';
+    h += '<div class="qcard">';
+    h += '<span class="tag">' + q.part + '</span>';
+    h += '<p class="qtext">' + (idx+1) + '. ' + q.q + '</p>';
+    for (var i=0;i<q.opts.length;i++){
+      h += '<button class="opt" data-i="' + i + '"><span class="k">' + 'ABCD'.charAt(i) + '</span><span class="t">' + q.opts[i] + '</span></button>';
+    }
+    h += '<div class="fb" id="fb"></div>';
+    h += '<button class="next" id="nextBtn">' + (idx===total-1 ? '看我的成绩 ✨' : '下一题 →') + '</button>';
+    h += '</div>';
+    quizEl.innerHTML = h;
+    var btns = quizEl.querySelectorAll('.opt');
+    for (var j=0;j<btns.length;j++){
+      btns[j].addEventListener('click', onPick);
+    }
+    document.getElementById('nextBtn').addEventListener('click', nextQ);
+    updateHud();
+  }
+
+  function onPick(e){
+    if (locked) return;
+    var b = e.currentTarget;
+    var pick = parseInt(b.getAttribute('data-i'),10);
+    var q = QS[idx];
+    var ok = (pick === q.ans);
+    locked = true;
+    answers[idx] = pick;
+    if (ok) score++;
+    var all = quizEl.querySelectorAll('.opt');
+    for (var i=0;i<all.length;i++){
+      var node = all[i];
+      var k = parseInt(node.getAttribute('data-i'),10);
+      node.disabled = true;
+      node.style.pointerEvents = 'none';
+      if (k === q.ans) node.classList.add('correct');
+      else if (k === pick) node.classList.add('wrong');
+      else node.classList.add('dim');
+    }
+    var fb = document.getElementById('fb');
+    fb.className = 'fb show ' + (ok ? 'ok' : 'no');
+    fb.innerHTML = (ok ? '✅ 太棒了，答对啦！' : '❌ 正确答案是 ' + 'ABCD'.charAt(q.ans) + '。') + '<br>' + q.exp;
+    document.getElementById('nextBtn').classList.add('show');
+    beep(ok);
+    updateHud();
+  }
+
+  function nextQ(){
+    if (idx < total-1){ idx++; renderQ(); }
+    else { showResult(); }
+  }
+
+  function showResult(){
+    quizEl.innerHTML = '';
+    var tpz = document.getElementById('tip'); if (tpz) tpz.style.display = 'none';
+    document.getElementById('barFill').style.width = '100%';
+    document.getElementById('hudNum').textContent = '已完成 ' + total + ' 题';
+    var rate = score/total;
+    var lv, icon, starN, cmt;
+    if (rate >= 0.9){
+      lv='古诗达人'; icon='🏆'; starN=5;
+      cmt='你把诗句背得滚瓜烂熟，字音、诗意也抓得准准的——王维和苏轼要是穿越过来，大概会拉着你一起游山玩水！这个“古诗达人”的称号，你稳稳收下。';
+    } else if (rate >= 0.6){
+      lv='后起之秀'; icon='🌟'; starN=4;
+      cmt='已经很有一身诗气啦！大部分字音和诗意你都拿下了，只差几处小细节。把错题里的诗句大声读两遍，下一次就能升级成“古诗达人”。';
+    } else {
+      lv='再接再厉'; icon='💪'; starN=2;
+      cmt='别灰心，古诗就像老朋友，多见几次就熟啦。先把错题中最喜欢的诗句抄一遍、读三遍，再来闯一次关，进步会特别明显。';
+    }
+    document.getElementById('badge').textContent = icon;
+    document.getElementById('level').textContent = lv;
+    document.getElementById('stars').innerHTML = '★'.repeat(starN) + '<span style="color:#e3d9c4">' + '★'.repeat(5-starN) + '</span>';
+    document.getElementById('scoreNum').textContent = score;
+    document.getElementById('comment').textContent = cmt;
+    resultEl.classList.add('show');
+    resultEl.scrollIntoView({behavior:'smooth', block:'start'});
+
+    var rv = '';
+    var wrongCount = 0;
+    for (var i=0;i<QS.length;i++){
+      if (answers[i] !== QS[i].ans){
+        wrongCount++;
+        rv += '<div class="ritem"><div class="q">' + (i+1) + '. ' + QS[i].q + '</div>';
+        rv += '<div class="mine">你选：' + (answers[i]===undefined ? '未作答' : 'ABCD'.charAt(answers[i]) + '. ' + QS[i].opts[answers[i]]) + '</div>';
+        rv += '<div class="right">正确：' + 'ABCD'.charAt(QS[i].ans) + '. ' + QS[i].opts[QS[i].ans] + '</div>';
+        rv += '<div style="color:#6d5b47;margin-top:3px">💡 ' + QS[i].exp + '</div></div>';
+      }
+    }
+    var revBox = document.getElementById('review');
+    if (wrongCount === 0){
+      rv = '<div class="ritem" style="text-align:center;color:#1e7a4a;font-weight:700">🎉 全部答对，一道错题都没有！</div>';
+    }
+    revBox.innerHTML = '<p class="rtitle">📖 错题回顾（共 ' + wrongCount + ' 题）</p>' + rv;
+    if (rate >= 0.6) confetti();
+  }
+
+  function confetti(){
+    var colors = ['#f0a92f','#2fae63','#e8554d','#5aa9e6','#c084fc','#ffd166'];
+    for (var i=0;i<36;i++){
+      var d = document.createElement('div');
+      d.className = 'confetti';
+      d.style.left = Math.random()*100 + 'vw';
+      d.style.background = colors[Math.floor(Math.random()*colors.length)];
+      d.style.animationDuration = (1.8 + Math.random()*1.6) + 's';
+      d.style.animationDelay = (Math.random()*0.6) + 's';
+      document.body.appendChild(d);
+      (function(node){ setTimeout(function(){ node.remove(); }, 2600); })(d);
+    }
+  }
+
+  var actx = null;
+  function beep(ok){
+    if (!soundOn) return;
+    try{
+      if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+      var t = actx.currentTime;
+      var fs = ok ? [660, 880] : [300, 200];
+      for (var i=0;i<fs.length;i++){
+        var o = actx.createOscillator(), g = actx.createGain();
+        o.type = 'sine'; o.frequency.value = fs[i];
+        var st = t + i*0.1;
+        g.gain.setValueAtTime(0.0001, st);
+        g.gain.exponentialRampToValueAtTime(0.14, st+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, st+0.16);
+        o.connect(g); g.connect(actx.destination);
+        o.start(st); o.stop(st+0.2);
+      }
+    }catch(err){}
+  }
+
+  document.getElementById('soundBtn').addEventListener('click', function(){
+    soundOn = !soundOn;
+    this.textContent = soundOn ? '🔊' : '🔇';
+    if (soundOn) beep(true);
+  });
+
+  document.getElementById('againBtn').addEventListener('click', function(){
+    idx = 0; score = 0; locked = false; answers = [];
+    resultEl.classList.remove('show');
+    document.getElementById('review').classList.remove('show');
+    renderQ();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  document.getElementById('reviewBtn').addEventListener('click', function(){
+    var rvBox = document.getElementById('review');
+    rvBox.classList.toggle('show');
+    if (rvBox.classList.contains('show')) { setTimeout(function(){ rvBox.scrollIntoView({behavior:'smooth', block:'start'}); }, 80); }
+  });
+
+  renderQ();
+})();
+</script>
+</body>
+</html>
