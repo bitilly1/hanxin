@@ -2798,11 +2798,11 @@ Maintainer: aReo
 Installed-Size: 5984
 Depends: mobilesubstrate
 Filename: ./debs/rootless/com.flex2areo.apptools15rootless_2.9.9_iphoneos-arm64.deb
-Size: 2525372
-MD5sum: c5f278ddb6d00af0d3809b9301590302
-SHA1: d8292d1accb37e2494bdd067d0a4bce60ffdf9d8
-SHA256: 1cb5862148f4ddf74455bcc91d27bb16e50f2724655f193b3f187c8ecf05d6ba
-Section: 功能
+Size: 2524944
+MD5sum: cf80c8973b520ad719b494427c69963c
+SHA1: b0a60b10c7b6d030732f7ca9ae88ef6e9656446f
+SHA256: 37eba61dd5bc9a5097f1d5094768685708a7489c1832ef8b0ad65a119c513565
+Section: 功能助手
 Description: AppTools for iOS15-17 Rootless
 Author: aReo
 Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
