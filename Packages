@@ -3556,6 +3556,48 @@ Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
 Name: 优雅分屏 GraceSplit
 Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
 
+Package: com.zer0.gracesplit
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: zer0moon
+Installed-Size: 1884
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/rootless/com.zer0.gracesplit_1.1.1_iphoneos-arm64.deb
+Size: 390340
+MD5sum: fb3d566f7dd66f55eb02ae74ec9eb94e
+SHA1: f0bf8a2e320140869fac528777672ac93299fe64
+SHA256: 2e74de9ae83eefbb3ebaff2e832f4380521c75683b732a43184e31deadf4c3e9
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: com.zer0.gracesplit
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: zer0moon
+Installed-Size: 1884
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/roothide/com.zer0.gracesplit_1.1.1_iphoneos-arm64e.deb
+Size: 389364
+MD5sum: c2a57bd8885200c4d7ade1e0180eeea0
+SHA1: 69e4d7b0f45a928655220f8ced4cdf786ac7abe8
+SHA256: afba9cf08c9d2e189e42ebf4c263b4ddeee4b5d35d7c78fa7c845ecea7b484d0
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
 Package: jp.dcsyhi.zetsu
 Version: 1.4.1
 Architecture: iphoneos-arm
