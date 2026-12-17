@@ -2506,17 +2506,17 @@ Name: Souvenir-rootless
 Sileodepiction: https://apt.bitilly.cn/Description/Souvenir/Souvenir.json
 
 Package: com.flex2areo.appprotect
-Version: 2.4.5
+Version: 2.4.9
 Architecture: iphoneos-arm64
 Maintainer: aReo
-Installed-Size: 2808
+Installed-Size: 2792
 Depends: mobilesubstrate,preferenceloader
 Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
-Filename: ./debs/rootless/com.flex2areo.appprotect_2.4.5_iphoneos-arm64.deb
-Size: 746456
-MD5sum: c8c82307018d23ee70fd45955c3af56c
-SHA1: 50635d766ceea75a8eb0ee617a901d3873676b2d
-SHA256: 5b4ff7286455169e8124d9de11aa5f507cec6f3f357925d50c0f6ceb698f02d4
+Filename: ./debs/rootless/com.flex2areo.appprotect_2.4.9_iphoneos-arm64.deb
+Size: 746800
+MD5sum: 11fb13af6db7943e06b72796551f21e2
+SHA1: 1b8fb3c864c2fa9020c57e6db679533d11e4cdb4
+SHA256: f6d333a2af01617b9a5ee5f64c54d777b8ab491fc9172007eb008f4ae67e7b40
 Section: 功能助手
 Description: App 隐私保护
 Author: aReo
@@ -2525,17 +2525,17 @@ Name: AppProtect(Rootless)
 Sileodepiction: https://apt.bitilly.cn/Description/AppProtect/AppProtect.json
 
 Package: com.flex2areo.appprotect
-Version: 2.4.5
+Version: 2.4.9
 Architecture: iphoneos-arm64e
 Maintainer: aReo
-Installed-Size: 2664
+Installed-Size: 2648
 Depends: mobilesubstrate,preferenceloader
 Conflicts: com.flex2areo.appprotectroothide,  com.flex2areo.appprotectrootless
-Filename: ./debs/roothide/com.flex2areo.appprotect_2.4.5_iphoneos-arm64e.deb
-Size: 706768
-MD5sum: 2e232e76c8d8f63d481da52d0a59f2f0
-SHA1: 658d80c2be573f1071e3ef3e96d970eb672eb264
-SHA256: 04a27e4a703893abf09e86d0514fd6dba86cbb6c4c711e5546a94b54f3eab260
+Filename: ./debs/roothide/com.flex2areo.appprotect_2.4.9_iphoneos-arm64e.deb
+Size: 708564
+MD5sum: 071a00a0434528824e8cbc0c66085de7
+SHA1: f7785ed109340f2a6955d632d49181718cdccc86
+SHA256: 7d465a8ef9d546b528249d43a5cd1bccd21a8225387c0879a60dff281a73e465
 Section: 功能助手
 Description: App 隐私保护
 Author: aReo
@@ -2756,16 +2756,16 @@ Name: AppTools15-16(Roothide)
 Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools15.json
 
 Package: com.flex2areo.apptools15roothide
-Version: 2.9.9
+Version: 3.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aReo
-Installed-Size: 5936
+Installed-Size: 5984
 Depends: mobilesubstrate
-Filename: ./debs/roothide/com.flex2areo.apptools15roothide_2.9.9_iphoneos-arm64e.deb
-Size: 2534976
-MD5sum: e8c375d0110606d9f6df584f4405b4db
-SHA1: 6100a40481abd32a95defd3fb61502efb8f976b9
-SHA256: 0a8383e3687587f539bbbb6d4721188abb240578fcbbf43501c4481ea1f6b4a0
+Filename: ./debs/roothide/com.flex2areo.apptools15roothide_3.0.0_iphoneos-arm64e.deb
+Size: 2550588
+MD5sum: c1bd93cb1638db39d0200ef37a7e9797
+SHA1: 7076bc4c64fac938e8c0b92c8678d76520d916a4
+SHA256: 1b90a5fab27c3de06c71de96f128da3ea9211643c518ad84beae5f0a07b526c0
 Section: 功能助手
 Description: AppTools for iOS15-17 Roothide
 Author: aReo
@@ -2792,16 +2792,16 @@ Name: AppTools15-16(Rootless)
 Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools15.json
 
 Package: com.flex2areo.apptools15rootless
-Version: 2.9.9
+Version: 3.0.0
 Architecture: iphoneos-arm64
 Maintainer: aReo
-Installed-Size: 5984
+Installed-Size: 6068
 Depends: mobilesubstrate
-Filename: ./debs/rootless/com.flex2areo.apptools15rootless_2.9.9_iphoneos-arm64.deb
-Size: 2524944
-MD5sum: cf80c8973b520ad719b494427c69963c
-SHA1: b0a60b10c7b6d030732f7ca9ae88ef6e9656446f
-SHA256: 37eba61dd5bc9a5097f1d5094768685708a7489c1832ef8b0ad65a119c513565
+Filename: ./debs/rootless/com.flex2areo.apptools15rootless_3.0.0_iphoneos-arm64.deb
+Size: 2561780
+MD5sum: dfdf0348114ab1874c74ca480f121374
+SHA1: 4407e80c933dcd5a76d0e86166d6803c92df6825
+SHA256: 0631ed9ba7973e1fd2d073d1b8903ecce0940bb11dc056bc363ec64e5838efb4
 Section: 功能助手
 Description: AppTools for iOS15-17 Rootless
 Author: aReo
@@ -3509,6 +3509,48 @@ SHA1: d1f1cb13d1d415b23ac3ec63f1858454f0877bab
 SHA256: fec0e688698df3d331fec2275cf6c1e2b83660c626e6ed53f4c06bf3715d77cf
 Section: 分屏工具
 Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合 GraceScript 可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: com.zer0.gracesplit
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: zer0moon
+Installed-Size: 1868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/rootless/com.zer0.gracesplit_1.1.0_iphoneos-arm64.deb
+Size: 382360
+MD5sum: e1737766d4a2e9e12ff1023f1a18bab4
+SHA1: a450b9c2c4ec1ac9f5345cc38789495aefb56df6
+SHA256: e85afb284e3d24b3625eda6eba10c337111d5d295d6c1b16d64c3b6cf5722065
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: com.zer0.gracesplit
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: zer0moon
+Installed-Size: 1868
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/roothide/com.zer0.gracesplit_1.1.0_iphoneos-arm64e.deb
+Size: 382984
+MD5sum: 3afa080d9c7989999bf04109e991fa19
+SHA1: 31bf3dad5ff43c6df64f20a43311dcbc08abf2d2
+SHA256: d58044a17af3a448904585d8e0109ae9070a78b2f1ff419ba4d8c6d274511935
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
 Author: zer0moon
 Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
 Name: 优雅分屏 GraceSplit

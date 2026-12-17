@@ -87,7 +87,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "AppProtect v2.4.5",
+"text": "AppProtect v2.4.9",
 "title": "最新版本"
 },
 {
@@ -115,13 +115,13 @@
 "views": [
 {
 "class": "DepictionLabelView",
-"text": "AppProtect v2.4.5",
+"text": "AppProtect v2.4.9",
 "fontWeight": "bold",
 "fontSize": 16
 },
 {
 "class": "DepictionLabelView",
-"text": "日志更新于 2026.08.03",
+"text": "日志更新于 2026.10.31",
 "fontWeight": "semibold",
 "fontSize": 12,
 "textColor": "#999",
