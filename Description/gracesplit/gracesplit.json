@@ -85,7 +85,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "1.1.1",
+"text": "1.1.2",
 "title": "最新版本"
 },
 {
@@ -113,6 +113,29 @@
 "views": [
 {
 "class": "DepictionLabelView",
+"text": "1.1.2",
+"fontWeight": "bold",
+"fontSize": 16
+},
+{
+"class": "DepictionLabelView",
+"text": "日志更新于 2026.12.18",
+"fontWeight": "semibold",
+"fontSize": 12,
+"textColor": "#999",
+"alignment": 2
+}
+]
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "\n\n1.键盘底栏高度改为自由调节。\n\n2.调节浮窗大小、底栏高度时显示预览。"
+},
+{
+"class": "DepictionLayerView",
+"views": [
+{
+"class": "DepictionLabelView",
 "text": "1.1.1",
 "fontWeight": "bold",
 "fontSize": 16
@@ -129,7 +152,7 @@
 },
 {
 "class": "DepictionMarkdownView",
-"markdown": "\n\n •	浮窗默认开启大小改为自由调节。"
+"markdown": "\n\n1.浮窗默认开启大小改为自由调节。"
 },
 {
 "class": "DepictionLayerView",
