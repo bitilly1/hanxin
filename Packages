@@ -169,24 +169,6 @@ Icon: https://apt.bitilly.cn/images/1a1.png
 Name: 时间主宰-rootless
 
 Package: cn.bitilly.3dappversionspoofer
-Version: 1.1.4
-Architecture: iphoneos-arm
-Maintainer: 0xkuj
-Installed-Size: 396
-Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
-Filename: ./debs/rootfull/cn.bitilly.3dappversionspoofer_1.1.4_iphoneos-arm.deb
-Size: 54952
-MD5sum: 88c18add46eb94401f04456d88b92e05
-SHA1: 9490a20a84b245075f4752faf4c729cc76966d5f
-SHA256: c9914de6e3c0234182c7c9229d79456cc9241888759513441984abe0e9fe554c
-Section: 功能助手
-Description: 直接从3D菜单和偏好中添加应用程序修改版本号功能
-Author: 0xkuj
-Icon: https://apt.bitilly.cn/Description/3DAppVersionSpooferPrefs/icon.png
-Name: 3DAppVersionSpoofer
-Sileodepiction: https://apt.bitilly.cn/Description/3DAppVersionSpooferPrefs/3DAppVersionSpooferPrefs.json
-
-Package: cn.bitilly.3dappversionspoofer
 Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: 0xkuj
@@ -767,24 +749,6 @@ Sponsor: Netskao
 
 Package: cn.bitilly.dyhook
 Version: 1.0.1
-Architecture: iphoneos-arm
-Maintainer: x✨
-Installed-Size: 188
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/rootfull/cn.bitilly.dyhook_1.0.1_iphoneos-arm.deb
-Size: 33696
-MD5sum: 3b31b803c33c14b8c72917f47f6b4ae3
-SHA1: b23a7e4c151eb11e1ebf9a7f80e7ba1342aafc76
-SHA256: d94c0456e2103f9bc438c4029c185671ddad89bda0796ecd0dd1b282dd27d721
-Section: 软件优化
-Description: 首页视频界面双指双击弹出设置UI--测试群里大佬制作
-Author: x✨
-Icon: https://apt.bitilly.cn/images/douyin.png
-Name: 抖音图层
-Sileodepiction: https://apt.bitilly.cn/Description/dyhook/dyhook.json
-
-Package: cn.bitilly.dyhook
-Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: x✨
 Installed-Size: 208
@@ -796,24 +760,6 @@ SHA1: 6f0c53362947871369fb279c7647b6945428a5db
 SHA256: ac3a2c923ac7bea92a8fc2fda5575ef10e65e1b830e58f155b65bd032f354ea1
 Section: 软件优化
 Description: 首页视频界面双指双击弹出设置UI-- 测试群里大佬制作
-Author: x✨
-Icon: https://apt.bitilly.cn/images/douyin.png
-Name: 抖音图层
-Sileodepiction: https://apt.bitilly.cn/Description/dyhook/dyhook.json
-
-Package: cn.bitilly.dyhook
-Version: 1.0.2
-Architecture: iphoneos-arm
-Maintainer: x✨
-Installed-Size: 188
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/rootfull/cn.bitilly.dyhook_1.0.2_iphoneos-arm.deb
-Size: 34612
-MD5sum: 3332c273716354b6228ea40f4df4a341
-SHA1: 01d2b9eb6e8898643185976ae7c6d9abfe49fe24
-SHA256: 3b009b13fea52986cfe0ca4da37803640cb7b169b71b0516bad8a75f549efd80
-Section: 软件优化
-Description: 首页视频界面双指双击弹出设置UI--测试群里大佬制作
 Author: x✨
 Icon: https://apt.bitilly.cn/images/douyin.png
 Name: 抖音图层
@@ -1735,23 +1681,6 @@ Sileodepiction: https://apt.bitilly.cn/Description/SquidExtender/SE.json
 
 Package: codes.aurora.kayoko
 Version: 1.4.2
-Architecture: iphoneos-arm
-Maintainer: Traurige <hello@traurige.dev>
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: ./debs/rootfull/codes.aurora.kayoko_1.4.2_iphoneos-arm.deb
-Size: 88220
-MD5sum: 2c6fed3131a7312404fe713b6cf4b5a8
-SHA1: 1cc07a7516ec35385ecf7dc4c5c7249c09dceafe
-SHA256: 565b4771f3fb665e82cb3452d6db5d3d1d3af7241d8924d691f85add525303c2
-Section: 功能助手
-Description: 功能丰富的iOS剪贴板管理器
-Author: Traurige <hello@traurige.dev>
-Icon: https://apt.bitilly.cn/Description/kayoko/Icon.png
-Name: Kayoko
-Sileodepiction: https://apt.bitilly.cn/Description/kayoko/kayoko.json
-
-Package: codes.aurora.kayoko
-Version: 1.4.2
 Architecture: iphoneos-arm64
 Maintainer: Traurige <hello@traurige.dev>
 Installed-Size: 956
@@ -1820,150 +1749,6 @@ Author: Alexandra Aurora Göttlicher
 Icon: https://apt.bitilly.cn/Description/kayoko/Icon.png
 Name: Kayoko
 Sileodepiction: https://apt.bitilly.cn/Description/kayoko/kayoko.json
-
-Package: com.25mao.MiYou
-Version: 3.6-6
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.6-6_iphoneos-arm.deb
-Size: 8559460
-MD5sum: c291ff6b29eada16bac3d7c351657c2e
-SHA1: 45f1af19ed763a50e97a61a22fa53af665ac35bf
-SHA256: 4289bd8e85ad516fc085d8477920de5e346e96d247281a44e02ffd69550c4198
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.6-4.1
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.6-4.1_iphoneos-arm.deb
-Size: 8661932
-MD5sum: 7d586bd69e91ae95ba77d1d991a677dc
-SHA1: 735e9b9a3f15d72fb223079a412a602766fd9be2
-SHA256: 99c412b3afe16f12e29f67dd2a55e525cc437870b8e1540628ce557b29205be3
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.6-5
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.6-5_iphoneos-arm.deb
-Size: 8525220
-MD5sum: 6c0383ea4faf301362a1212a374cb78d
-SHA1: ef4e741dd48d25b0f8e477101eec58f4089b3abd
-SHA256: 9901dcb88a28870e7d2597c19911a89832c13890b4060ba230843abbc61b93fe
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.6-8
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.6-8_iphoneos-arm.deb
-Size: 8602328
-MD5sum: 0212b8ff1fe7b78c238a66b49a738060
-SHA1: 70cc75349ad27c1c7acdd6496c4190e31af75718
-SHA256: bbf17bdcfd67c229a124645db4d03d1132227d355c9088ef48c8e80314b41258
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.7-0
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.7-0_iphoneos-arm.deb
-Size: 8619200
-MD5sum: cdbec0c8206c84f5dfe099c3911edc8b
-SHA1: 65eab377469b70175dfa27ab5bab555a4c47e60a
-SHA256: 92cdf2a0146fabcf5cb60804297104b2fe046b73441c99f358bf710844eb0203
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.7-1
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.7-1_iphoneos-arm.deb
-Size: 9610820
-MD5sum: f1b1595d33ac82976c1f37d617f7c7a3
-SHA1: 36acf135724acf5f8a6ebd070671d3c00c59777e
-SHA256: ac0dee8822bce490b6b3eaffc55afe3c382a919be52757f6a6a6f3f5c2806f04
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.7-2
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.7-2_iphoneos-arm.deb
-Size: 9638920
-MD5sum: 557dc27d95c751abea4948efe8a888bb
-SHA1: 8dc9ce1c81ecc4060747529cfbc585a9a9d1f0dd
-SHA256: 64d7da1a43548e6fbf518155f0a9b7f646195f50a7a845368ddcf2eec0feb1d1
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
-
-Package: com.25mao.miyou
-Version: 3.7-3
-Architecture: iphoneos-arm
-Maintainer: admin@25mao.com
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: ./debs/rootfull/com.25mao.miyou_3.7-3_iphoneos-arm.deb
-Size: 9676168
-MD5sum: 6b2ad63173b876938ad27400ddb89d9d
-SHA1: 7ce68c9c609fde23df660d473b9db84efd5f6cb2
-SHA256: 928464407922d6d937396e7b1f61e681f63429bbaf4afa527b9e85ad83caa3c7
-Section: 微信插件
-Priority: optional
-Description: 微信助手-密友
-Author: Mao
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 微信助手
-Sponsor: admin@25mao.com
 
 Package: com.25mao.miyou
 Version: 3.8-0
@@ -2095,44 +1880,6 @@ Sponsor: admin@25mao.com
 
 Package: com.HBWechatHelper.ailun
 Version: 2.1.9
-Architecture: iphoneos-arm
-Maintainer: HuangBai <QQ:1343309363@qq.com>
-Depends: firmware (>= 7.0), mobilesubstrate
-Filename: ./debs/rootfull/com.HBWechatHelper.ailun_2.1.9_iphoneos-arm.deb
-Size: 7239664
-MD5sum: fbfe52b92d8747c08b86a87b84d52335
-SHA1: a7b0243ea301d19b67b7736a598ea266de6d4d75
-SHA256: 7c7c5bb8f2549d15280e652018bfd0ed5cc2da83b8f807e42810504612cda139
-Section: 微信插件
-Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
-Author: HuangBai <QQ:1343309363@qq.com>
-Dev: HuangBai
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 黄白助手(微信娱乐插件)
-Sileodepiction: https://apt.bitilly.cn/Description/HBWechatHelper/HBWechatHelper.json
-Sponsor: Mao
-
-Package: com.HBWechatHelper.ailun
-Version: 2.1.9
-Architecture: iphoneos-arm64
-Maintainer: HuangBai <QQ:1343309363@qq.com>
-Depends: firmware (>= 7.0), mobilesubstrate
-Filename: ./debs/rootless/com.HBWechatHelper.ailun_2.1.9_iphoneos-arm64.deb
-Size: 7240480
-MD5sum: 8d93015ae7e8d7d5cfd04569e1307c9c
-SHA1: d07c50c42f54a090404f1902ca7e49af9dcbf8f2
-SHA256: 13a9d133b37b467480ba29df5548f681be797ee8da602c2db876f388a2e0a859
-Section: 微信插件
-Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
-Author: HuangBai <QQ:1343309363@qq.com>
-Dev: HuangBai
-Icon: https://apt.bitilly.cn/images/WeChat.png
-Name: 黄白助手(微信娱乐插件)
-Sileodepiction: https://apt.bitilly.cn/Description/HBWechatHelper/HBWechatHelper.json
-Sponsor: Mao
-
-Package: com.HBWechatHelper.ailun
-Version: 2.1.9
 Architecture: iphoneos-arm64e
 Maintainer: HuangBai <QQ:1343309363@qq.com>
 Pre-Depends: rootless-compat(>= 0.9)
@@ -2142,6 +1889,44 @@ Size: 7105044
 MD5sum: 27b08a4f0590eb9aaee7f80852caa908
 SHA1: 04a85d5204b657949ce4f466c45908ad4b51eadc
 SHA256: 4bb13ef453a120402653c5c22cad7a23e35e3a60acc1d2ea247fa3db5a9b3588
+Section: 微信插件
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
+Author: HuangBai <QQ:1343309363@qq.com>
+Dev: HuangBai
+Icon: https://apt.bitilly.cn/images/WeChat.png
+Name: 黄白助手(微信娱乐插件)
+Sileodepiction: https://apt.bitilly.cn/Description/HBWechatHelper/HBWechatHelper.json
+Sponsor: Mao
+
+Package: com.HBWechatHelper.ailun
+Version: 2.2.1
+Architecture: iphoneos-arm
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: ./debs/rootfull/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm.deb
+Size: 7921136
+MD5sum: f6eeafa8f4725bd642ff043bf7a4c1e5
+SHA1: 17c31f4b440b318e811622689f58afc70758dce7
+SHA256: 62da21a2a20709f8956613fb8ed24e3e6abad37ecbaec48fbd5a50338b3d4638
+Section: 微信插件
+Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
+Author: HuangBai <QQ:1343309363@qq.com>
+Dev: HuangBai
+Icon: https://apt.bitilly.cn/images/WeChat.png
+Name: 黄白助手(微信娱乐插件)
+Sileodepiction: https://apt.bitilly.cn/Description/HBWechatHelper/HBWechatHelper.json
+Sponsor: Mao
+
+Package: com.HBWechatHelper.ailun
+Version: 2.2.1
+Architecture: iphoneos-arm64
+Maintainer: HuangBai <QQ:1343309363@qq.com>
+Depends: firmware (>= 7.0), mobilesubstrate
+Filename: ./debs/rootless/com.HBWechatHelper.ailun_2.2.1_iphoneos-arm64.deb
+Size: 7924136
+MD5sum: d78e19d1903b3fe91002d60ecf1716a7
+SHA1: cce7abcbba634960059859e731dd9ea5ee7d4f36
+SHA256: 0e982ecbd3c7832babbc8e9f2944a1ef9fef93795970434d6a4c6babe6d27ebe
 Section: 微信插件
 Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
 Author: HuangBai <QQ:1343309363@qq.com>
@@ -2544,192 +2329,16 @@ Name: AppProtect(Roothide)
 Sileodepiction: https://apt.bitilly.cn/Description/AppProtect/AppProtect.json
 
 Package: com.flex2areo.apptools14
-Version: 1.9.4
-Architecture: iphoneos-arm
-Maintainer: aReo
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_1.9.4_iphoneos-arm.deb
-Size: 344336
-MD5sum: 10b5a6877d7111ed0111b64972c7e03e
-SHA1: 2a3801f41e692b5a7a46c5ecd5291c6f460561a4
-SHA256: aa2beb738365e8ea9f12984c05f0fb75fb6f149428ca223da34dbeb4c286d832
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Name: AppTools for iOS14
-
-Package: com.flex2areo.apptools14
-Version: 2.0.1
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1444
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.1_iphoneos-arm.deb
-Size: 347840
-MD5sum: 183b8a1d9599f0d90932ef6fd45f1a59
-SHA1: 24859292cac90b2b8dca92c78a07b504a5ab3a4a
-SHA256: e740891ff638cc2fa7be606e6e9ade549132cf53e632d948cd127a55a1639d52
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/images/apptools.png
-Name: AppTools for iOS14
-
-Package: com.flex2areo.apptools14
-Version: 2.0.2
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1492
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.2_iphoneos-arm.deb
-Size: 365492
-MD5sum: c4dda0cc94632815f36d01b04c7ad34e
-SHA1: cb1b61fb6156b18ea49d78c48f0a13c87c658bb2
-SHA256: 73d6748429a72b37b5e407451c8b46c4922b2e567a0527967b1d69efe71f3a89
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.3
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1492
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.3_iphoneos-arm.deb
-Size: 360660
-MD5sum: 3eaf6c74abe50d015e94f2cffa216721
-SHA1: 43c48f5ee49478c350487c3181f0262e5494d328
-SHA256: 846673b2f222c0f7897442c58c87463257d8895ba0af1ea0b978b78a23403358
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.4
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1492
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.4_iphoneos-arm.deb
-Size: 392388
-MD5sum: 94a15c6dc100d05aa586bb8c2f14d459
-SHA1: b7f5b6f81ebcb80cf4b3a43bf0a6bb8ea551f01a
-SHA256: d184393865761fc2cf616090e130f4fa0894951d40d71ba3e19598b3cf23b524
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.5
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1492
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.5_iphoneos-arm.deb
-Size: 392396
-MD5sum: f6596d1b4622c98b74825fd0b7fdd632
-SHA1: 2a384c030d843a3927015858af42b13dea0bc92f
-SHA256: 88a00a16c7a8e3018bbeb7ac78d43e75e36dd2e663ed83469fa7fe570beaa384
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.6
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1508
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.6_iphoneos-arm.deb
-Size: 359944
-MD5sum: 736e612e915b7daddad6e7049a9ef725
-SHA1: fda8a2ecf7e926283325bdfbb2df81f271cd52ee
-SHA256: af2ab15f4803a5cf6ac33bdd0ddcdc5d0f6f689366a50c661b0f9eb49ef468f2
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.8
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1236
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.8_iphoneos-arm.deb
-Size: 245428
-MD5sum: 63663069c20ab43faf59ae9e3eb00d73
-SHA1: 87f66df7eb1ea005a0c5cc3ff96a39363921394e
-SHA256: adac1e99ccafe7ef9fa1580af125c765d3342412c68dfedd02041d7ac68ab652
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.0.9
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 1236
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.0.9_iphoneos-arm.deb
-Size: 245820
-MD5sum: 5ff47a18cdfb97774ce6465829392213
-SHA1: d56bfd0c2feb70783a4bbe13951325daf45176f8
-SHA256: c7c0b35af0806b587bd85f69e4d4b64b2f962be992a23a3be3244ec21bd2a5d2
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.1.0
+Version: 2.1.5
 Architecture: iphoneos-arm
 Maintainer: aReo
 Installed-Size: 2104
 Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.1.0_iphoneos-arm.deb
-Size: 442300
-MD5sum: 6b80df7907853cc0bbc43ad94f09aa1d
-SHA1: d9fd2cc8ad133fe652abbd7ba2b26e339cc06436
-SHA256: dfb763909bd5180e535aae5cbe8597fb5a55c153df4c4f10f6cbf55c59a38a74
-Section: 功能助手
-Description: An icon tool.
-Author: aReo
-Icon: https://apt.bitilly.cn/Description/apptools/apptools.png
-Name: AppTools for iOS14
-Sileodepiction: https://apt.bitilly.cn/Description/apptools/apptools.json
-
-Package: com.flex2areo.apptools14
-Version: 2.1.1
-Architecture: iphoneos-arm
-Maintainer: aReo
-Installed-Size: 2104
-Depends: mobilesubstrate
-Filename: ./debs/rootfull/com.flex2areo.apptools14_2.1.1_iphoneos-arm.deb
-Size: 446576
-MD5sum: 537f55fbe2fc4576fd5d8f1273ed9f68
-SHA1: fe2b0c07a3bdebfa694ab08da873ef7fe97e5c6e
-SHA256: 1591975a3e6e9c4be12578439aaf57965ae9e5a86c7324581391101aea7be2b6
+Filename: ./debs/rootfull/com.flex2areo.apptools14_2.1.5_iphoneos-arm.deb
+Size: 439904
+MD5sum: b8b92b02b72f2e9cdbcbf3391115f649
+SHA1: 90de83665e40d05822ff9e30086d9ef6ece01674
+SHA256: acdde3438c8a24bde70eb9897cfeddd376c6856dc41075ae90032c7587177a6e
 Section: 功能助手
 Description: An icon tool.
 Author: aReo
