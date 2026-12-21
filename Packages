@@ -2672,15 +2672,15 @@ Name: mango
 Sileodepiction: http://apt.bitilly.cn/Description/mango/mango.json
 
 Package: com.hx.bluetoothbatteryalert
-Version: 5.2.10
+Version: 5.2.29
 Architecture: iphoneos-arm64e
 Maintainer: Hx
 Depends: preferenceloader, launchctl
-Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_5.2.10_iphoneos-arm64e.deb
-Size: 19652
-MD5sum: 31f76d9452a3851613aa4c2f42e1ab8f
-SHA1: 28475e3f82ce17a8fa89056254cbc33ccf2d1f08
-SHA256: ff2cebbdf1e5957ef72dd45f3a6652a60760248e04bff6d6cc1943a8c48c1f8c
+Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_5.2.29_iphoneos-arm64e.deb
+Size: 4864800
+MD5sum: b5b4e2d34e449002b0167cf3857b3a64
+SHA1: 1f7ecaf48f1420c3d6df95d4cb78cf84a4c1a993
+SHA256: 5865314b1e72b1c2c0c5a457b423a254f6b9374d7f4d83fe2672ae08a6387caa
 Section: 功能助手
 Description: 隐根蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
 Name: 蓝牙低电量提醒
