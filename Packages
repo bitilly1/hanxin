@@ -2672,15 +2672,29 @@ Name: mango
 Sileodepiction: http://apt.bitilly.cn/Description/mango/mango.json
 
 Package: com.hx.bluetoothbatteryalert
-Version: 5.2.29
+Version: 5.2.35
+Architecture: iphoneos-arm64
+Maintainer: Hx
+Depends: preferenceloader, launchctl
+Filename: ./debs/rootless/com.hx.bluetoothbatteryalert_5.2.35_iphoneos-arm64.deb
+Size: 4866376
+MD5sum: 236109b1faa8158e1cb460f650cb97fc
+SHA1: 48839947a52e6bef8e19fee04cd8ff32f1b15e0f
+SHA256: 00a70c01ab3285c68c93106a8782fb37ecaaa69f3a85ba82e905eaffb72c24e1
+Section: 功能助手
+Description: 无根蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
+Name: 蓝牙低电量提醒
+
+Package: com.hx.bluetoothbatteryalert
+Version: 5.2.35
 Architecture: iphoneos-arm64e
 Maintainer: Hx
 Depends: preferenceloader, launchctl
-Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_5.2.29_iphoneos-arm64e.deb
-Size: 4864800
-MD5sum: b5b4e2d34e449002b0167cf3857b3a64
-SHA1: 1f7ecaf48f1420c3d6df95d4cb78cf84a4c1a993
-SHA256: 5865314b1e72b1c2c0c5a457b423a254f6b9374d7f4d83fe2672ae08a6387caa
+Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_5.2.35_iphoneos-arm64e.deb
+Size: 4865612
+MD5sum: 67b7dc79173c1633e8d46ed01ca80086
+SHA1: 46555000c230f700bf4379c074d1d4b9730b1b5d
+SHA256: 16a0d1662b199a5ce92d056b6550c843d2ac9e4496ca5eaa15990bbdb5a52d65
 Section: 功能助手
 Description: 隐根蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
 Name: 蓝牙低电量提醒
