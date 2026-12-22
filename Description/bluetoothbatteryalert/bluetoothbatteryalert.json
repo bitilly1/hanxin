@@ -71,7 +71,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "5.2.35",
+"text": "1.0.0",
 "title": "最新版本"
 },
 {
@@ -99,7 +99,7 @@
 "views": [
 {
 "class": "DepictionLabelView",
-"text": "5.2.35",
+"text": "1.0.0",
 "fontWeight": "bold",
 "fontSize": 16
 },
@@ -115,7 +115,7 @@
 },
 {
 "class": "DepictionMarkdownView",
-"markdown": "\n\n1.新增语音播报中文或者英文\n\n2.新增自定义检查间隔\n\n3.新增振动提醒时长。"
+"markdown": "\n\n首个正式版\n\n1.新增语音播报中文或者英文，\n\n2.新增自定义检查间隔，\n\n3.新增振动提醒时长，\n\n4.新增跳变播报。"
 },
 
 ]

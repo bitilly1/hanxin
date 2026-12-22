@@ -2672,15 +2672,15 @@ Name: mango
 Sileodepiction: http://apt.bitilly.cn/Description/mango/mango.json
 
 Package: com.hx.bluetoothbatteryalert
-Version: 5.2.35
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Hx
 Depends: preferenceloader, launchctl
-Filename: ./debs/rootless/com.hx.bluetoothbatteryalert_5.2.35_iphoneos-arm64.deb
-Size: 4866288
-MD5sum: b02b7a9f696aa37ad1fc3eae6a665c37
-SHA1: a9ff87fc5fe960fcb7be0f61463a7761e5aac1a0
-SHA256: a9a7e09132e2b055007be987830bdc8bafdf5d956c8f3b24dfa772757215bd50
+Filename: ./debs/rootless/com.hx.bluetoothbatteryalert_1.0.0_rootless_iphoneos-arm64.deb
+Size: 4867076
+MD5sum: 54103ddba1e1a04e994a3ad402ee88db
+SHA1: 67652f010572dde2c98496109fb4c35405d66b86
+SHA256: f9782d3bb812d29bd59cb406b9480d788f2c8a41e15c5706e3fd08d6825d8347
 Section: 功能助手
 Description: 无根(rootless)蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
 Icon: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.png
@@ -2688,15 +2688,15 @@ Name: 蓝牙低电量提醒
 Sileodepiction: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.json
 
 Package: com.hx.bluetoothbatteryalert
-Version: 5.2.35
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Hx
 Depends: preferenceloader, launchctl
-Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_5.2.35_iphoneos-arm64e.deb
-Size: 4866880
-MD5sum: b88c1ae1597ebe86ae64667ee927e4a1
-SHA1: 985996b6fef2d3abfe2b14b394c0818761e3ea21
-SHA256: 4a9f3d2a52e181dda4d14d7332c28c8351c150b8f99524f72aaffb11217fece2
+Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_1.0.0_iphoneos-arm64e.deb
+Size: 4866172
+MD5sum: 29b8f4cb8c6f84d02a5b557549122428
+SHA1: 38505f30bf5ebde6b05ade13026aa171b4fffbc5
+SHA256: 05541ead334ff0503434e659b2db42f2042346228afddf3f44f0609536f7b86e
 Section: 功能助手
 Description: 隐根蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
 Icon: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.png
@@ -3114,48 +3114,6 @@ Name: 数字APP越狱屏蔽(iOS14)
 Sileodepiction: https://apt.htv123.com/sileo/697
 
 Package: com.zer0.gracesplit
-Version: 1.1.2
-Architecture: iphoneos-arm64
-Maintainer: zer0moon
-Installed-Size: 1904
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.hssw.split
-Replaces: com.hssw.split
-Provides: com.hssw.split
-Filename: ./debs/rootless/com.zer0.gracesplit_1.1.2_iphoneos-arm64.deb
-Size: 394080
-MD5sum: 8478186fc7f958ab0a7fd4d48636cd52
-SHA1: a72582f7067e13a4888a083256b71741f7cc1d51
-SHA256: 4ce01f624f95fed2c10b21f21d6dd6a4e3936f685e760e21c4878003f6d6e610
-Section: 分屏工具
-Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
-Author: zer0moon
-Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
-Name: 优雅分屏 GraceSplit
-Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
-
-Package: com.zer0.gracesplit
-Version: 1.1.2
-Architecture: iphoneos-arm64e
-Maintainer: zer0moon
-Installed-Size: 1904
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.hssw.split
-Replaces: com.hssw.split
-Provides: com.hssw.split
-Filename: ./debs/roothide/com.zer0.gracesplit_1.1.2_iphoneos-arm64e.deb
-Size: 393684
-MD5sum: 7ab87980914ac31fa8c4404d4301bc01
-SHA1: fca16adce1505df53a2be995caf7944ad704334f
-SHA256: 2421df017d89e262d58c106c55ce577aa1192328908040a909d21d1c241e5230
-Section: 分屏工具
-Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
-Author: zer0moon
-Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
-Name: 优雅分屏 GraceSplit
-Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
-
-Package: com.zer0.gracesplit
 Version: 1.1.3
 Architecture: iphoneos-arm64
 Maintainer: zer0moon
@@ -3190,6 +3148,48 @@ Size: 436188
 MD5sum: bfe2b0aa14a8c51fe340372abdb0f5f4
 SHA1: c4aa6e902b22e655f5adbe9b3a34af076b1563ef
 SHA256: 37fe1df953476b4fb91a27b1c498453c0e28a1a0bbaaa606f0b8545782c0af1c
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: com.zer0.gracesplit
+Version: 1.1.4
+Architecture: iphoneos-arm64
+Maintainer: zer0moon
+Installed-Size: 2052
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/rootless/com.zer0.gracesplit_1.1.4_iphoneos-arm64.deb
+Size: 437140
+MD5sum: b36e9060e67b53564c7a4fc3df90a004
+SHA1: 4db15492c48f0cb40e7f8b0cd2fdffca1973a981
+SHA256: 62a34b29f3a9c309b1e5ac3aa74cd56c53a8e9be08106c4d7c8a6cc9b84de253
+Section: 分屏工具
+Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
+Author: zer0moon
+Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
+Name: 优雅分屏 GraceSplit
+Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: com.zer0.gracesplit
+Version: 1.1.4
+Architecture: iphoneos-arm64e
+Maintainer: zer0moon
+Installed-Size: 2052
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.hssw.split
+Replaces: com.hssw.split
+Provides: com.hssw.split
+Filename: ./debs/roothide/com.zer0.gracesplit_1.1.4_iphoneos-arm64e.deb
+Size: 437500
+MD5sum: d6162cf144034f7db822284af7cb45a2
+SHA1: a9b7606c8beb06d006d53840d1e1a0d9633c4d3d
+SHA256: a5a62cf7210d942de3d678a0555445d06031fc145e37715a1d06743e0554de54
 Section: 分屏工具
 Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
 Author: zer0moon
