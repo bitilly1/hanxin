@@ -2703,6 +2703,38 @@ Icon: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryal
 Name: 蓝牙低电量提醒
 Sileodepiction: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.json
 
+Package: com.hx.bluetoothbatteryalert
+Version: 1.1.5
+Architecture: iphoneos-arm64
+Maintainer: Hx
+Depends: preferenceloader, launchctl
+Filename: ./debs/rootless/com.hx.bluetoothbatteryalert_1.1.5_rootless_iphoneos-arm64.deb
+Size: 29408
+MD5sum: eba3d71ebcce9c2d3bf86a569764f901
+SHA1: dd1692ff053970e8c5106bb58726f9529ed11cd6
+SHA256: 10d9b31384e020058e4c5815e1dff8255d5ce953f5a8240be5d0d1ec19cb13f8
+Section: 功能助手
+Description: 无根(rootless)蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
+Icon: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.png
+Name: 蓝牙低电量提醒
+Sileodepiction: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.json
+
+Package: com.hx.bluetoothbatteryalert
+Version: 1.1.5
+Architecture: iphoneos-arm64e
+Maintainer: Hx
+Depends: preferenceloader, launchctl
+Filename: ./debs/roothide/com.hx.bluetoothbatteryalert_1.1.5_iphoneos-arm64e.deb
+Size: 28924
+MD5sum: c75705b5ed7f0b7e023aece361dceb4f
+SHA1: d24b39e7cc1b1b2497d90766f764ff639aa71ec5
+SHA256: ab0ab9ffc02fb1d0ef366f891b1b3c3ee89f846c8ac57cce76b805ac852797d1
+Section: 功能助手
+Description: 隐根蓝牙配件低电量提醒，使用独立后台服务，不注入 SpringBoard。
+Icon: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.png
+Name: 蓝牙低电量提醒
+Sileodepiction: http://apt.bitilly.cn/Description/bluetoothbatteryalert/bluetoothbatteryalert.json
+
 Package: com.ibreak.switchcolor
 Version: 0.0.1
 Architecture: iphoneos-arm64

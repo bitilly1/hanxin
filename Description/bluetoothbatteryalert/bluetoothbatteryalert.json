@@ -71,7 +71,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "1.0.0",
+"text": "1.1.5",
 "title": "最新版本"
 },
 {
@@ -94,6 +94,29 @@
 "class": "DepictionStackView",
 "tabname": "更新日志",
 "views": [
+{
+"class": "DepictionLayerView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "1.1.5",
+"fontWeight": "bold",
+"fontSize": 16
+},
+{
+"class": "DepictionLabelView",
+"text": "日志更新于 2026.12.25",
+"fontWeight": "semibold",
+"fontSize": 12,
+"textColor": "#999",
+"alignment": 2
+}
+]
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "\n\n1.优化获取电量逻辑，\n\n2.更改语音播报调用方式，\n\n3.移除播报语音包大幅度降低包大小，\n\n圣诞节快乐！虽然我不过"
+},
 {
 "class": "DepictionLayerView",
 "views": [
