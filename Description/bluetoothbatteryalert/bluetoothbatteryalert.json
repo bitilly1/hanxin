@@ -71,7 +71,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "1.1.5",
+"text": "1.1.7",
 "title": "最新版本"
 },
 {
@@ -94,6 +94,29 @@
 "class": "DepictionStackView",
 "tabname": "更新日志",
 "views": [
+{
+"class": "DepictionLayerView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "1.1.7",
+"fontWeight": "bold",
+"fontSize": 16
+},
+{
+"class": "DepictionLabelView",
+"text": "日志更新于 2026.12.25",
+"fontWeight": "semibold",
+"fontSize": 12,
+"textColor": "#999",
+"alignment": 2
+}
+]
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "\n\n1.优化未连接蓝牙设备时插件耗电问题，更省电了。"
+},
 {
 "class": "DepictionLayerView",
 "views": [

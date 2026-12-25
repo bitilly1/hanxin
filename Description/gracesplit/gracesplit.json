@@ -85,7 +85,7 @@
 },
 {
 "class": "DepictionTableTextView",
-"text": "1.1.4",
+"text": "1.2.0",
 "title": "最新版本"
 },
 {
@@ -108,6 +108,29 @@
 "class": "DepictionStackView",
 "tabname": "更新日志",
 "views": [
+{
+"class": "DepictionLayerView",
+"views": [
+{
+"class": "DepictionLabelView",
+"text": "1.2.0",
+"fontWeight": "bold",
+"fontSize": 16
+},
+{
+"class": "DepictionLabelView",
+"text": "日志更新于 2026.12.25",
+"fontWeight": "semibold",
+"fontSize": 12,
+"textColor": "#999",
+"alignment": 2
+}
+]
+},
+{
+"class": "DepictionMarkdownView",
+"markdown": "\n\n1.新增横屏模式：应用可按平板样式横屏使用，支持时分左右两栏。\n\n2.新增自由缩放：浮窗宽高可单独调整，内容自动重排。\n\n3.新增内容大小：每个应用可单独调节显示比例。\n\n4.浮窗打字时，键盘以正常大小显示在屏幕底部。\n\n5.浮窗可一键切换横竖，并记住每个应用上次的大小。\n\n6.新增关闭动画：轻烟、飘升、星散。\n\n7.转屏时自动收起键盘；分隔条靠近中间自动吸附。\n\n8.改善iOS15的分屏、横屏键盘和切换动画。"
+},
 {
 "class": "DepictionLayerView",
 "views": [
