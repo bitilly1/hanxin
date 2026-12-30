@@ -3262,51 +3262,34 @@ Name: 优雅分屏 GraceSplit
 Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
 
 Package: dev.traurige.eneko
-Version: 2.1.0
-Architecture: iphoneos-arm64e
-Maintainer: Hx <QQ985745559>
-Installed-Size: 508
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Conflicts: love.litten.eneko
-Filename: ./debs/roothide/dev.traurige.eneko_2.1.0_iphoneos-arm64e.deb
-Size: 96724
-MD5sum: 3312a3e21b34cb81d4fc6f9833e091d6
-SHA1: 6638e1426f5d3036614a50bbe8d22e4b79eb0b02
-SHA256: 2499bb9712cafacd8367553c68f90ee3994f29d03b801d5e9068d29db29c91f5
-Section: 功能助手
-Description: Live wallpapers for iOS (iOS 16 rootless/roothide adaptation)
-Author: Traurige <hello@traurige.dev>
-Name: Eneko
-
-Package: dev.traurige.eneko
-Version: 2.1.3
+Version: 2.1.4
 Architecture: iphoneos-arm64
 Maintainer: Hx
 Installed-Size: 508
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: love.litten.eneko
-Filename: ./debs/rootless/Eneko 2.1.3 rootless.deb
-Size: 105924
-MD5sum: f8b105f8a092012931fca6c95e4f3c6d
-SHA1: 5c6c289d57af8d0aecf815b091ac78b2172ebf2d
-SHA256: 12270b7eff1f09fdeca1874376f8e7f306856f45f41b3ad2cbd482c2dc46c78a
+Filename: ./debs/rootless/Eneko 2.1.4 rootless.deb
+Size: 104970
+MD5sum: 2ec8120a3542f96278e8c177b2f064a2
+SHA1: b7e36da474ec67b02ded350a18fa4026202b2530
+SHA256: 6762e8e9baae81e045231cbe4b1bdf105d852293d7c93b7a2b77cd6f22a19346
 Section: 功能助手
 Description: iOS 视频壁纸（锁屏/主屏/设置/通话），Hx 基于原作者 Traurige 源码维护适配 iOS 16
 Author: Traurige (Hx 维护)
 Name: Eneko
 
 Package: dev.traurige.eneko
-Version: 2.1.3
+Version: 2.1.4
 Architecture: iphoneos-arm64e
 Maintainer: Hx
 Installed-Size: 508
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: love.litten.eneko
-Filename: ./debs/roothide/Eneko 2.1.3 roothide.deb
-Size: 104422
-MD5sum: 0e344bee89f302730635772cbba51bd2
-SHA1: c4df8f113d2907023e00374c76e21374d7b5cf3b
-SHA256: e79e64a5ef81798540a27526e42c6f4304f29cc092e61d57cfeead6a3ab0337e
+Filename: ./debs/roothide/Eneko 2.1.4 roothide.deb
+Size: 103496
+MD5sum: 2bfd98eaedb40e2ae3ebebf24d7b3787
+SHA1: 6312618c47306bb8eea783af95796f93ebde8b9b
+SHA256: 9a07e07e95224a3c8d2386846b9e847f00de96d5acf5d107bc3214cb6960032a
 Section: 功能助手
 Description: iOS 视频壁纸（锁屏/主屏/设置/通话），Hx 基于原作者 Traurige 源码维护适配 iOS 16
 Author: Traurige (Hx 维护)
