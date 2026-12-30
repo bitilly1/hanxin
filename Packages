@@ -3262,38 +3262,42 @@ Name: 优雅分屏 GraceSplit
 Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
 
 Package: dev.traurige.eneko
-Version: 2.1.4
+Version: 2.1.3
 Architecture: iphoneos-arm64
 Maintainer: Hx
-Installed-Size: 508
+Installed-Size: 560
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: love.litten.eneko
-Filename: ./debs/rootless/Eneko 2.1.4 rootless.deb
-Size: 104970
-MD5sum: 2ec8120a3542f96278e8c177b2f064a2
-SHA1: b7e36da474ec67b02ded350a18fa4026202b2530
-SHA256: 6762e8e9baae81e045231cbe4b1bdf105d852293d7c93b7a2b77cd6f22a19346
+Filename: ./debs/rootless/dev.traurige.eneko_2.1.3_iphoneos-arm64.deb
+Size: 116096
+MD5sum: 9adc1b88f0f26c7a8017cb4f55bb1ae8
+SHA1: 9af6e81096b4f5485887ffbfcd6f87a52b532e38
+SHA256: 0dc04d2e5be10b000afffe73097ae515d5ea1ad770bfb9d742a43ee2f53a0350
 Section: 功能助手
 Description: iOS 视频壁纸（锁屏/主屏/设置/通话），Hx 基于原作者 Traurige 源码维护适配 iOS 16
 Author: Traurige (Hx 维护)
+Icon: https://apt.bitilly.cn/Description/eneko/icon.png
 Name: Eneko
+Sileodepiction: https://apt.bitilly.cn/Description/eneko/eneko.json
 
 Package: dev.traurige.eneko
-Version: 2.1.4
+Version: 2.1.3
 Architecture: iphoneos-arm64e
 Maintainer: Hx
-Installed-Size: 508
+Installed-Size: 560
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: love.litten.eneko
-Filename: ./debs/roothide/Eneko 2.1.4 roothide.deb
-Size: 103496
-MD5sum: 2bfd98eaedb40e2ae3ebebf24d7b3787
-SHA1: 6312618c47306bb8eea783af95796f93ebde8b9b
-SHA256: 9a07e07e95224a3c8d2386846b9e847f00de96d5acf5d107bc3214cb6960032a
+Filename: ./debs/roothide/dev.traurige.eneko_2.1.3_iphoneos-arm64e.deb
+Size: 116416
+MD5sum: 6d98110ecb6bd7ae8990fcc6298c0e58
+SHA1: e016264246a09856f628ef66aee0de48594cf0a2
+SHA256: e3c1d899cca9a9bf7f46c28cbf0ed6528d3d57208ad4ab4a8ef913038e4d691b
 Section: 功能助手
 Description: iOS 视频壁纸（锁屏/主屏/设置/通话），Hx 基于原作者 Traurige 源码维护适配 iOS 16
 Author: Traurige (Hx 维护)
+Icon: https://apt.bitilly.cn/Description/eneko/icon.png
 Name: Eneko
+Sileodepiction: https://apt.bitilly.cn/Description/eneko/eneko.json
 
 Package: jp.dcsyhi.zetsu
 Version: 1.4.1
