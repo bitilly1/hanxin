@@ -3178,27 +3178,6 @@ Name: 数字APP越狱屏蔽(iOS14)
 Sileodepiction: https://apt.htv123.com/sileo/697
 
 Package: com.zer0.gracesplit
-Version: 1.1.3
-Architecture: iphoneos-arm64e
-Maintainer: zer0moon
-Installed-Size: 2052
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.hssw.split
-Replaces: com.hssw.split
-Provides: com.hssw.split
-Filename: ./debs/roothide/com.zer0.gracesplit_1.1.3_iphoneos-arm64e.deb
-Size: 436188
-MD5sum: bfe2b0aa14a8c51fe340372abdb0f5f4
-SHA1: c4aa6e902b22e655f5adbe9b3a34af076b1563ef
-SHA256: 37fe1df953476b4fb91a27b1c498453c0e28a1a0bbaaa606f0b8545782c0af1c
-Section: 分屏工具
-Description: 优雅分屏：浮窗、收纳条、上下分屏、组卡片（可存到主屏幕）；配合优雅触控可在浮窗里后台跑脚本
-Author: zer0moon
-Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
-Name: 优雅分屏 GraceSplit
-Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
-
-Package: com.zer0.gracesplit
 Version: 1.1.4
 Architecture: iphoneos-arm64
 Maintainer: zer0moon
@@ -3281,6 +3260,40 @@ Author: zer0moon
 Icon: http://apt.bitilly.cn/Description/gracesplit/icon.png
 Name: 优雅分屏 GraceSplit
 Sileodepiction: http://apt.bitilly.cn/Description/gracesplit/gracesplit.json
+
+Package: dev.traurige.eneko
+Version: 2.1.0
+Architecture: iphoneos-arm64
+Maintainer: Hx <QQ985745559>
+Installed-Size: 508
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.eneko
+Filename: ./debs/rootless/dev.traurige.eneko_2.1.0_iphoneos-arm64.deb
+Size: 97804
+MD5sum: 1f41599139acbfb1154a2b8b4dad9fe5
+SHA1: c8314bb5de45a1f24db90a9fcbc2159c46cd0a33
+SHA256: 4de7177a1e0eb0145d4d3165f2197da7507a163dcaef49a46cc5b70bc75aa402
+Section: 功能助手
+Description: Live wallpapers for iOS (iOS 16 rootless/roothide adaptation)
+Author: Traurige <hello@traurige.dev>
+Name: Eneko
+
+Package: dev.traurige.eneko
+Version: 2.1.0
+Architecture: iphoneos-arm64e
+Maintainer: Hx <QQ985745559>
+Installed-Size: 508
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.eneko
+Filename: ./debs/roothide/dev.traurige.eneko_2.1.0_iphoneos-arm64e.deb
+Size: 96724
+MD5sum: 3312a3e21b34cb81d4fc6f9833e091d6
+SHA1: 6638e1426f5d3036614a50bbe8d22e4b79eb0b02
+SHA256: 2499bb9712cafacd8367553c68f90ee3994f29d03b801d5e9068d29db29c91f5
+Section: 功能助手
+Description: Live wallpapers for iOS (iOS 16 rootless/roothide adaptation)
+Author: Traurige <hello@traurige.dev>
+Name: Eneko
 
 Package: jp.dcsyhi.zetsu
 Version: 1.4.1
